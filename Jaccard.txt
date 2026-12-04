@@ -1,0 +1,27 @@
+Top 5 nonexistent edges by Jaccard Coefficient
+
+Edge 1
+Node 1: 276
+Node 2: 291
+Score: 0.6666666667
+
+Edge 2
+Node 1: 136
+Node 2: 269
+Score: 0.6521739130
+
+Edge 3
+Node 1: 269
+Node 2: 280
+Score: 0.6458333333
+
+Edge 4
+Node 1: 26
+Node 2: 318
+Score: 0.6216216216
+
+Edge 5
+Node 1: 28
+Node 2: 97
+Score: 0.6136363636
+

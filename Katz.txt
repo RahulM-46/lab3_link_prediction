@@ -1,0 +1,27 @@
+Top 5 nonexistent edges by Katz Score
+
+Edge 1
+Node 1: 285
+Node 2: 303
+Score: 95.3182350000
+
+Edge 2
+Node 1: 17
+Node 2: 94
+Score: 91.7403490000
+
+Edge 3
+Node 1: 107
+Node 2: 122
+Score: 91.1732010000
+
+Edge 4
+Node 1: 150
+Node 2: 303
+Score: 89.1030600000
+
+Edge 5
+Node 1: 258
+Node 2: 293
+Score: 85.4276570000
+
